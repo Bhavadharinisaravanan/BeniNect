@@ -1,0 +1,29 @@
+# Sensitive Configuration Files - keep application.properties out of git
+# (use environment variables on Render instead)
+backend/src/main/resources/application.properties
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.development
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Node modules
+node_modules/
+
+# Build outputs
+target/
+build/
+dist/
